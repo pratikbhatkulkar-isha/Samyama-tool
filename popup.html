@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Reminder Timer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+<h2>⏰ Reminder Timer</h2>
+
+<div class="form">
+  <input type="number" id="minutes" placeholder="Minutes">
+  <input type="text" readonly id="message" value="Watch Your Breath" placeholder="Reminder message">
+  <button id="add">Add Reminder</button>
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>Remaining</th>
+      <th>Message</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody id="timerList"></tbody>
+</table>
+
+<script src="popup.js"></script>
+</body>
+</html>
